@@ -1,4 +1,5 @@
 HCES_MICRODATA/*.csv
+HCES2324.Rproj
 
 # History files
 .Rhistory
@@ -22,6 +23,7 @@ HCES_MICRODATA/*.csv
 
 # RStudio files
 .Rproj.user/
+
 
 # produced vignettes
 vignettes/*.html
