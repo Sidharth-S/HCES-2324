@@ -5,7 +5,7 @@ Recompiling HCES Microdata to estimate official figures of MPCE, item-wise expen
 
 Requires Level 14, 15 Microdata
 
-Download the microdata and run data_loader.R first to load the data onto R. Then execute mpce.R and item_wise.R to generate user-friendly tables. All R files are commented with explanation. 
+Download the microdata and execute mpce.R to generate user-friendly tables. All R files are commented with explanation. 
 
 
 
